@@ -8,7 +8,9 @@
 * free for ever
 * no js combined
 * great idea`s
-<br />
+
+***
+
 * Document
 * how to use
 * version`s
